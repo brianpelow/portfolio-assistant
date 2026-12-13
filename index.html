@@ -122,7 +122,7 @@ const SYSTEM_PROMPT = `You are a knowledgeable assistant for Brian Pelow's engin
 === GENERATED: LIVE PORTFOLIO FACTS ===
 Rebuilt 2026-12-13 from the GitHub API, STATE.md in code-compliance-auditor, and the strategy documents themselves. These facts are current; where anything below disagrees, these win.
 
-PORTFOLIO: Public repos: 45; Scheduled agents: 37; Audit average: 95.8/100; Grade distribution: 36 A, 8 B, 1 C. Not every repo has a scheduled agent; only the count above does.
+PORTFOLIO: Public repos: 45; Scheduled agents: 38; Audit average: 95.8/100; Grade distribution: 36 A, 8 B, 1 C. Not every repo has a scheduled agent; only the count above does.
 
 STRATEGY SERIES (read in this order; each keeps its earlier version under versions/):
 1. integrated-strategy (entry point): "The Integrated Strategy: Platform, Organization, Governance". Version 2.0, December 2026, about 1,900 words. Its argument, in its section headings: Regulators Retreated, Agents Advanced, and the Portfolio Talked Back; The Three Failures Still Hold, With Sharper Edges; The Sequence Holds, and Durability Joins It; Controls Decay Unless Someone Proves They Work; The Organization That Gets This Right Looks Different by 2028; Three Moves, and the Measures That Prove Them.
@@ -142,7 +142,7 @@ Control plane and governance:
 - compliance-chaos-engineer: Chaos engineering for governance controls: deliberately inject governance failures into a simulated environment and score whether the controls detect them [A 100]
 - fintech-platform-reference: Reference architecture for a regulated fintech engineering platform  -  ADRs, system design, catalog definitions, and SLO specs [B 90]
 - orbit-platform: Production Services Control Plane  -  a 6-stage image build and deployment governance framework for regulated financial services [A 99]
-- platform-conductor: Meta-orchestrator for the brianpelow platform  -  coordinates agents, detects failures, and publishes weekly health summaries [A 99]
+- platform-conductor: Meta-orchestrator for the brianpelow platform  -  coordinates agents, detects failures, and publishes weekly health summaries [A 98]
 - regulatory-change-impact-agent: Takes regulatory guidance, identifies affected systems, and produces a sequenced remediation plan  -  deterministic impact mapping for regulated engineering organizations [A 99]
 Autonomous intelligence:
 - ai-regulation-tracker: Nightly agent monitoring OCC, FCA, ECB, FFIEC, CFPB, and EU AI Act feeds for AI-relevant regulatory developments  -  published daily to GitHub Discussions [A 96]
@@ -152,7 +152,7 @@ Autonomous intelligence:
 Agentic systems:
 - ai-incident-war-room: Live multi-agent AI incident simulation for regulated industries  -  five agents coordinate in real time to produce a complete incident response package [B 89]
 - ai-model-autopsy: An agentic post-mortem investigator for publicly-documented AI failures, analyzed through a replay and governance lens. Deterministic structural spine, LLM narrative. [A 99]
-- DataPipelineAgent: Agentic ETL orchestrator  -  monitors data sources, detects schema drift, and auto-heals pipelines [A 99]
+- DataPipelineAgent: Agentic ETL orchestrator  -  monitors data sources, detects schema drift, and auto-heals pipelines [A 98]
 - IncidentPilot: Multi-agent incident response orchestrator  -  triage, escalation, runbook generation, and post-mortems with LangGraph [A 99]
 Interactive tools:
 - cto-interview-simulator: An AI-powered CTO interview simulator  -  experience the interview before you sit down with the candidate [B 89]
@@ -168,12 +168,12 @@ Observability:
 - genai-trace-conformance: A deterministic conformance validator for GenAI and agent telemetry. Checks real OTLP traces against OpenTelemetry's GenAI semantic conventions: required gen_ai.* attributes, token/cost observability, content-capture safety, and agent-trace structure. Graded, CI-gateable, no LLM. [A 99]
 - otel-pipeline-workbench: A deterministic workbench for OpenTelemetry Collector configs: lint them for correctness, security, and cost-safety, and simulate telemetry flow to see what a config actually drops, samples, and transforms. CI-gateable, no LLM. [A 99]
 Engineering metrics:
-- PlatformSLOBoard: Executive-grade platform SLO dashboard aggregating PagerDuty and Dynatrace reliability signals [A 99]
-- TeamHealthRadar: Engineering team health scoring  -  DORA metrics, SPACE framework signals, and AI-synthesized insights [A 98]
+- PlatformSLOBoard: Executive-grade platform SLO dashboard aggregating PagerDuty and Dynatrace reliability signals [A 98]
+- TeamHealthRadar: Engineering team health scoring  -  DORA metrics, SPACE framework signals, and AI-synthesized insights [A 99]
 - TechDebtLedger: Automated tech debt tracker  -  scans repos for complexity hotspots and surfaces a prioritized payoff roadmap [A 97]
 Platform patterns:
 - innersource-scorecard: Inner-source health scorecard  -  grades repos on discoverability, documentation, contribution friction, and adoption [A 99]
-- platform-maturity-model: Open framework and CLI for assessing platform engineering maturity  -  5-level model with automated evidence collection [A 98]
+- platform-maturity-model: Open framework and CLI for assessing platform engineering maturity  -  5-level model with automated evidence collection [A 99]
 - service-catalog-sync: Automated Backstage catalog hydration  -  scans repos, infers ownership and tech stack, keeps catalog fresh via CI [A 99]
 Developer productivity:
 - ai-authorship-ledger: Deterministic provenance for AI-assisted code. Attributes commits to authorship classes, checks distinct-human review on regulated paths, and seals each scan in a hash-chained ledger. No LLM. [A 99]
@@ -182,7 +182,7 @@ Developer productivity:
 - runbook-gen: Auto-generates operational runbooks from code, alerts, and incident history using AI [A 99]
 Just for fun:
 - code-roast: Paste any code and get it brutally but lovingly roasted by a senior engineer who has seen things [A 94]
-- sports-analytics-for-engineers: DORA metrics for sports teams  -  deployment frequency, change failure rate, and MTTR applied to your favorite teams [A 97]
+- sports-analytics-for-engineers: DORA metrics for sports teams  -  deployment frequency, change failure rate, and MTTR applied to your favorite teams [A 98]
 - vibe-check-cli: Analyzes the vibe of any GitHub repo  -  commit messages, PR titles, README tone  -  and delivers a brutally honest vibe report [A 97]
 Meta:
 - brianpelow: GitHub profile [C 84]
