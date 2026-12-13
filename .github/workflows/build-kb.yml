@@ -36,7 +36,7 @@ jobs:
       - name: Commit if changed
         run: |
           git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.email "103862833+brianpelow@users.noreply.github.com"
           git add index.html
           git diff --staged --quiet || git commit -m "chore(kb): rebuild live portfolio facts $(date -u +%Y-%m-%d)"
           git push
