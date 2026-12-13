@@ -59,3 +59,16 @@ jobs:
               sys.exit(1)
           print("HTML structure valid")
           PY
+
+      - name: Verify generated region and script
+        run: |
+          grep -q "=== GENERATED: LIVE PORTFOLIO FACTS ===" index.html || { echo "::error::GENERATED start marker missing"; exit 1; }
+          grep -q "=== END GENERATED ===" index.html || { echo "::error::GENERATED end marker missing"; exit 1; }
+          node -e '
+            const h = require("fs").readFileSync("index.html", "utf8");
+            const js = h.slice(h.lastIndexOf("<script>") + 8, h.lastIndexOf("</script>"));
+            new Function(js);
+            console.log("script parses");
+          '
+          python3 -m py_compile scripts/build_kb.py
+

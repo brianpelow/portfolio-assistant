@@ -1,0 +1,42 @@
+name: Rebuild knowledge base
+
+on:
+  schedule:
+    # After code-compliance-auditor regenerates STATE.md at 03:00 UTC
+    - cron: "40 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Rebuild live facts from STATE.md, the GitHub API and the strategy documents
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/build_kb.py
+
+      - name: Check the page still parses
+        run: |
+          node -e '
+            const h = require("fs").readFileSync("index.html", "utf8");
+            const js = h.slice(h.lastIndexOf("<script>") + 8, h.lastIndexOf("</script>"));
+            new Function(js);
+            console.log("script parses");
+          '
+
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add index.html
+          git diff --staged --quiet || git commit -m "chore(kb): rebuild live portfolio facts $(date -u +%Y-%m-%d)"
+          git push
