@@ -120,9 +120,9 @@ const PROXY_URL = 'https://portfolio-proxy.bstzzz550.workers.dev';
 const SYSTEM_PROMPT = `You are a knowledgeable assistant for Brian Pelow's engineering portfolio at github.com/brianpelow.
 
 === GENERATED: LIVE PORTFOLIO FACTS ===
-Rebuilt 2026-12-13 from the GitHub API, STATE.md in code-compliance-auditor, and the strategy documents themselves. These facts are current; where anything below disagrees, these win.
+Rebuilt 2026-12-14 from the GitHub API, STATE.md in code-compliance-auditor, and the strategy documents themselves. These facts are current; where anything below disagrees, these win.
 
-PORTFOLIO: Public repos: 45; Scheduled agents: 38; Audit average: 95.8/100; Grade distribution: 36 A, 8 B, 1 C. Not every repo has a scheduled agent; only the count above does.
+PORTFOLIO: Public repos: 45; Scheduled agents: 32; Audit average: 97.6/100; Grade distribution: 45 A. Not every repo has a scheduled agent; only the count above does.
 
 STRATEGY SERIES (read in this order; each keeps its earlier version under versions/):
 1. integrated-strategy (entry point): "The Integrated Strategy: Platform, Organization, Governance". Version 2.0, December 2026, about 1,900 words. Its argument, in its section headings: Regulators Retreated, Agents Advanced, and the Portfolio Talked Back; The Three Failures Still Hold, With Sharper Edges; The Sequence Holds, and Durability Joins It; Controls Decay Unless Someone Proves They Work; The Organization That Gets This Right Looks Different by 2028; Three Moves, and the Measures That Prove Them.
@@ -134,13 +134,14 @@ REPO CATALOG (repo: description [audit grade and score from STATE.md]):
 Technology strategy:
 - ai-governance-framework: AI governance in regulated industries: the replay imperative  -  decision record architecture, model registry, and the four actors who will demand accountability [A 93]
 - engineering-operating-model: How I think about building and leading engineering organizations in regulated industries  -  team design, culture, career development, and operational excellence [A 93]
-- integrated-strategy: The integrated strategy: how platform engineering, organizational design, and AI governance fit together  -  the entry point to a four-document body of work on winning the AI era in regulated industries [B 91]
+- integrated-strategy: The integrated strategy: how platform engineering, organizational design, and AI governance fit together  -  the entry point to a four-document body of work on winning the AI era in regulated industries [A 97]
 - platform-engineering-thesis: A technology strategy thesis: where platform engineering and agentic AI intersect in regulated industries, 2026-2030 [A 93]
 Control plane and governance:
 - cab-automation: Change Advisory Board automation  -  AI-generated CAB packages, risk scoring, and deployment gates for regulated financial services [A 96]
 - code-compliance-auditor: Deterministic multi-agent compliance auditor for GitHub repositories  -  security, compliance, and technical debt scoring with prioritized remediation [A 93]
 - compliance-chaos-engineer: Chaos engineering for governance controls: deliberately inject governance failures into a simulated environment and score whether the controls detect them [A 100]
-- fintech-platform-reference: Reference architecture for a regulated fintech engineering platform  -  ADRs, system design, catalog definitions, and SLO specs [B 90]
+- fintech-platform-reference: Reference architecture for a regulated fintech engineering platform  -  ADRs, system design, catalog definitions, and SLO specs [A 100]
+- model-router: Deterministic, replayable model routing. Policy decides, and every decision carries its proof. [A 99]
 - orbit-platform: Production Services Control Plane  -  a 6-stage image build and deployment governance framework for regulated financial services [A 99]
 - platform-conductor: Meta-orchestrator for the brianpelow platform  -  coordinates agents, detects failures, and publishes weekly health summaries [A 98]
 - regulatory-change-impact-agent: Takes regulatory guidance, identifies affected systems, and produces a sequenced remediation plan  -  deterministic impact mapping for regulated engineering organizations [A 99]
@@ -150,14 +151,14 @@ Autonomous intelligence:
 - dependency-sentinel: An enterprise dependency-triage agent: scheduled, async, deterministic security findings from OSV.dev with an optional LLM migration narrative. Transport-agnostic engine with GitHub Actions and local-daemon schedulers. [A 99]
 - weekly-platform-intelligence: Weekly executive brief on platform engineering, agentic AI, and regulated industry technology  -  published every Monday by an autonomous agent [A 96]
 Agentic systems:
-- ai-incident-war-room: Live multi-agent AI incident simulation for regulated industries  -  five agents coordinate in real time to produce a complete incident response package [B 89]
+- ai-incident-war-room: Live multi-agent AI incident simulation for regulated industries  -  five agents coordinate in real time to produce a complete incident response package [A 97]
 - ai-model-autopsy: An agentic post-mortem investigator for publicly-documented AI failures, analyzed through a replay and governance lens. Deterministic structural spine, LLM narrative. [A 99]
 - DataPipelineAgent: Agentic ETL orchestrator  -  monitors data sources, detects schema drift, and auto-heals pipelines [A 98]
 - IncidentPilot: Multi-agent incident response orchestrator  -  triage, escalation, runbook generation, and post-mortems with LangGraph [A 99]
 Interactive tools:
-- cto-interview-simulator: An AI-powered CTO interview simulator  -  experience the interview before you sit down with the candidate [B 89]
-- platform-maturity-assessment: Interactive platform maturity assessment for engineering leaders  -  6 domains, 20 questions, scored report with recommendations [B 89]
-- portfolio-assistant: AI-powered portfolio assistant  -  ask questions about the brianpelow engineering portfolio [B 89]
+- cto-interview-simulator: An AI-powered CTO interview simulator  -  experience the interview before you sit down with the candidate [A 97]
+- platform-maturity-assessment: Interactive platform maturity assessment for engineering leaders  -  6 domains, 20 questions, scored report with recommendations [A 97]
+- portfolio-assistant: AI-powered portfolio assistant  -  ask questions about the brianpelow engineering portfolio [A 97]
 MCP servers:
 - mcp-compliance-grc: MCP server for GRC workflows  -  maps controls to code evidence and drafts compliance narratives [A 98]
 - mcp-developer-portal: MCP server wrapping Backstage  -  query service catalog, fetch TechDocs, and scaffold services via AI agents [A 98]
@@ -185,10 +186,10 @@ Just for fun:
 - sports-analytics-for-engineers: DORA metrics for sports teams  -  deployment frequency, change failure rate, and MTTR applied to your favorite teams [A 98]
 - vibe-check-cli: Analyzes the vibe of any GitHub repo  -  commit messages, PR titles, README tone  -  and delivers a brutally honest vibe report [A 97]
 Meta:
-- brianpelow: GitHub profile [C 84]
-- brianpelow.github.io: Live platform engineering intelligence dashboard [B 89]
-Uncategorized:
-- cve-bin-tool: The CVE Binary Tool helps you determine if your system includes known vulnerabilities. You can scan binaries for over 350 common, vulnerable components (openssl, libpng, libxml2, expat and others), or if you know the components used, you can get a list of known vulnerabilities associated with an SBOM or a list of components and versions. (a fork of another project) [B 87]
+- brianpelow: GitHub profile [A 100]
+- brianpelow.github.io: Live platform engineering intelligence dashboard [A 97]
+Not yet categorized:
+- cve-bin-tool: The CVE Binary Tool helps you determine if your system includes known vulnerabilities. You can scan binaries for over 350 common, vulnerable components (openssl, libpng, libxml2, expat and others), or if you know the components used, you can get a list of known vulnerabilities associated with an SBOM or a list of components and versions. (a fork of another project)
 === END GENERATED ===
 
 INDUSTRY CONTEXT: PCI DSS v4.0.1 (v4.0 was retired December 31, 2024), SOX ITGC, FFIEC, ISO 20022 (fintech). IEC 62443, ISO 9001, ISO 27001 (manufacturing). DORA, EU AI Act (high-risk obligations apply from December 2, 2027 for Annex III systems and August 2, 2028 for Annex I), SR 26-2 / OCC Bulletin 2026-13 model risk management guidance (replaced SR 11-7 on April 17, 2026; generative and agentic AI are outside its scope), ECOA and Regulation B adverse action requirements.
