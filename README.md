@@ -1,4 +1,4 @@
-﻿# portfolio-assistant
+# portfolio-assistant
 
 > Ask questions about the brianpelow engineering portfolio: the repos, how they connect, and the strategy documents behind them.
 
