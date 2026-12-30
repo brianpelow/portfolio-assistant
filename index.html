@@ -141,20 +141,20 @@ Control plane and governance:
 - code-compliance-auditor: Deterministic multi-agent compliance auditor for GitHub repositories  -  security, compliance, and technical debt scoring with prioritized remediation [A 99]
 - compliance-chaos-engineer: Chaos engineering for governance controls: deliberately inject governance failures into a simulated environment and score whether the controls detect them [A 100]
 - fintech-platform-reference: Reference architecture for a regulated fintech engineering platform  -  ADRs, system design, catalog definitions, and SLO specs [A 100]
-- image-governance-pipeline: Production Services Control Plane  -  a 6-stage image build and deployment governance framework for regulated financial services [A 100]
+- image-governance-pipeline: Reference design for policy-gated image builds: a service registry, Open Policy Agent rules and a build validator that fail closed. [A 100]
 - model-router: Deterministic, replayable model routing. Policy decides, and every decision carries its proof. [A 99]
 - platform-conductor: Meta-orchestrator for the brianpelow platform  -  coordinates agents, detects failures, and publishes weekly health summaries [A 99]
 - regulatory-change-impact-agent: Takes regulatory guidance, identifies affected systems, and produces a sequenced remediation plan  -  deterministic impact mapping for regulated engineering organizations [A 99]
 Autonomous intelligence:
-- ai-regulation-tracker: Nightly agent monitoring OCC, FCA, ECB, FFIEC, CFPB, and EU AI Act feeds for AI-relevant regulatory developments  -  published daily to GitHub Discussions [A 99]
+- ai-regulation-tracker: Nightly agent that reads OCC, Federal Reserve, CFPB, FDIC, SEC, FCA and ECB feeds, plus EU AI Act news, and publishes a digest to GitHub Discussions. [A 99]
 - BoardroomBrief: Autonomous weekly engineering brief generator  -  pulls GitHub, JIRA, and incident data into exec-ready narratives [A 99]
 - dependency-sentinel: An enterprise dependency-triage agent: scheduled, async, deterministic security findings from OSV.dev with an optional LLM migration narrative. Transport-agnostic engine with GitHub Actions and local-daemon schedulers. [A 99]
 - weekly-platform-intelligence: Weekly executive brief on platform engineering, agentic AI, and regulated industry technology  -  published every Monday by an autonomous agent [A 99]
 Agentic systems:
 - ai-incident-war-room: Live multi-agent AI incident simulation for regulated industries  -  five agents coordinate in real time to produce a complete incident response package [A 100]
 - ai-model-autopsy: An agentic post-mortem investigator for publicly-documented AI failures, analyzed through a replay and governance lens. Deterministic structural spine, LLM narrative. [A 99]
-- DataPipelineAgent: Agentic ETL orchestrator  -  monitors data sources, detects schema drift, and auto-heals pipelines [A 99]
-- IncidentPilot: Multi-agent incident response orchestrator  -  triage, escalation, runbook generation, and post-mortems with LangGraph [A 100]
+- DataPipelineAgent: Monitors data sources, detects schema drift and quality failures, and proposes the fix for each pipeline. [A 99]
+- IncidentPilot: Rule-based incident triage, routing, runbook lookup and post-mortem drafting, run as a chain of small agents. [A 100]
 Interactive tools:
 - cto-interview-simulator: An AI-powered CTO interview simulator  -  experience the interview before you sit down with the candidate [A 100]
 - platform-maturity-assessment: Interactive platform maturity assessment for engineering leaders  -  6 domains, 20 questions, scored report with recommendations [A 100]
@@ -183,7 +183,7 @@ Developer productivity:
 - runbook-gen: Auto-generates operational runbooks from code, alerts, and incident history using AI [A 100]
 Just for fun:
 - code-roast: Paste any code and get it brutally but lovingly roasted by a senior engineer who has seen things [A 97]
-- sports-analytics-for-engineers: DORA metrics for sports teams  -  deployment frequency, change failure rate, and MTTR applied to your favorite teams [A 100]
+- sports-analytics-for-engineers: DORA metrics mapped onto sports, with illustrative sample figures. [A 100]
 - vibe-check-cli: Analyzes the vibe of any GitHub repo  -  commit messages, PR titles, README tone  -  and delivers a brutally honest vibe report [A 99]
 Meta:
 - brianpelow: GitHub profile [A 100]
